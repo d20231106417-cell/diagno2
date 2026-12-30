@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.pytest_cache/
+.ipynb_checkpoints/
+diagno.db
+reports_out/*.pdf
+models/*.pkl
+models/*.json
+models/*.txt
+notebooks/
+tests/
+*.bat
+.env

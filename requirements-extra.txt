@@ -1,0 +1,6 @@
+# Only needed for the notebook and the automated tests
+jupyter
+ipykernel
+seaborn>=0.13
+pytest
+httpx
